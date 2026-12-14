@@ -183,7 +183,10 @@ img { max-width: 100%; display: block; }
 .birrete { width: 70px; height: auto; margin: 0 auto; color: var(--oro); }
 .titulo {
   margin: .1em 0 .2em;
-  padding: 0 .1em .08em;
+  /* El degradado sólo pinta dentro de la caja: el trazo alto de la «N» y la cola de la «G» necesitan este aire.
+     El margen negativo devuelve el espacio de arriba para que el título no baje. */
+  margin-top: -.22em;
+  padding: .34em .3em .16em;
   font-family: var(--guion);
   font-weight: 400;
   font-size: clamp(3.6rem, 16vw, 7.8rem);
