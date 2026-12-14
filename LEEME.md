@@ -8,13 +8,14 @@ del Colegio Agustín Fernando de Pinedo: jueves 17/12/2026, 20:00 hs, Complejo J
 1. **Número de WhatsApp para las confirmaciones**: `invitacion.js`, `CONFIG.whatsapp`
    (código del país sin el 0: `0981 123 456` → `'595981123456'`). Mientras esté vacío, el botón
    «Confirmar por WhatsApp» avisa que falta.
-2. **Vista previa de WhatsApp**: en `index.html`, `og:image` tiene que ser la dirección completa
-   donde quede publicada. Hoy supone `https://brahianmoran1-ai.github.io/graduacion-9nob-2026/`.
+2. **Vista previa de WhatsApp**: en `index.html`, `og:url` y `og:image` tienen que ser la dirección completa
+   donde quede publicada: hoy `https://nosgraduamos-9nob.github.io/`.
 
-## Publicar en GitHub Pages
+## Dónde está publicada
 
-Crear el repositorio (por ejemplo `graduacion-9nob-2026`), subir estos archivos y en
-**Settings → Pages** elegir *Deploy from a branch*, rama `main`, carpeta `/ (root)`.
+<https://nosgraduamos-9nob.github.io/>: repositorio `nosgraduamos-9nob/nosgraduamos-9nob.github.io`
+(organización gratuita de GitHub a cargo de la cuenta `brahianmoran1-ai`), GitHub Pages desde `main`, carpeta raíz.
+Un cambio se publica con `git push`.
 
 ## Probar en la PC
 
