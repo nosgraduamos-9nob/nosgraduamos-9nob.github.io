@@ -4,7 +4,7 @@
 const CONFIG = {
   // WhatsApp que recibe las confirmaciones: código del país y número sin el 0 inicial.
   // Ejemplo: 0981 123 456 → '595981123456'. Vacío = el botón avisa que todavía falta.
-  whatsapp: '',
+  whatsapp: '595994251997',
   evento: new Date('2026-12-17T20:00:00-03:00'), // hora de Paraguay (UTC−3)
 };
 
