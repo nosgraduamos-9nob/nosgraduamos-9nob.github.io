@@ -1,0 +1,11 @@
+# Que los buscadores no muestren la invitación ni sus fotos (son de menores).
+# Va por nombre y no con «User-agent: *» para no frenar la vista previa de WhatsApp.
+User-agent: Googlebot
+User-agent: Googlebot-Image
+User-agent: Bingbot
+User-agent: Slurp
+User-agent: DuckDuckBot
+User-agent: Baiduspider
+User-agent: YandexBot
+User-agent: Applebot
+Disallow: /
