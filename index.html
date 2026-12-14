@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nos Graduamos · 9no B · Promoción 2026</title>
+<meta name="description" content="Graduación del 9no B, Promoción 2026 del Colegio Agustín Fernando de Pinedo. Jueves 17 de diciembre, 20:00 hs, en el Complejo José Meza (Ñemby).">
+<!-- Tiene fotos de los alumnos (menores): que los buscadores no la muestren. -->
+<meta name="robots" content="noindex, nofollow, noimageindex">
+<meta name="theme-color" content="#0e1d3a">
+<!-- Vista previa al compartir el enlace por WhatsApp. og:image tiene que ser la dirección COMPLETA donde quede publicada. -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="¡Nos Graduamos! · 9no B · Promoción 2026">
+<meta property="og:description" content="Te invitamos a celebrar con nosotros el jueves 17 de diciembre a las 20:00 hs en el Complejo José Meza.">
+<meta property="og:image" content="https://brahianmoran1-ai.github.io/graduacion-9nob-2026/img/vista-previa.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8E%93%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&amp;family=Great+Vibes&amp;family=Montserrat:wght@400;500;600&amp;display=swap">
+<link rel="stylesheet" href="estilos.css">
+<!-- Si invitacion.js no llega a correr, a los 6 s se quita el sobre y la invitación se ve igual. -->
+<script>document.documentElement.classList.add('js');setTimeout(function(){if(!window.invitacionLista)document.documentElement.classList.remove('js')},6000)</script>
+<script src="invitacion.js" defer></script>
+</head>
+<body>
+
+<!-- Entrada: el sobre se abre con un toque (sólo con JavaScript; sin él, la invitación se ve directo). -->
+<div class="sobre" id="sobre">
+  <button type="button" class="sobre-abrir" id="sobre-abrir" aria-label="Abrir la invitación">
+    <span class="sobre-arriba">Tenés una invitación</span>
+    <span class="sobre-figura" aria-hidden="true">
+      <span class="sobre-fondo"></span>
+      <span class="sobre-carta">
+        <span class="sobre-carta-guion">Nos Graduamos</span>
+        <span class="sobre-carta-curso">9no B · 2026</span>
+      </span>
+      <span class="sobre-bolsillo"></span>
+      <span class="sobre-solapa"></span>
+      <span class="sello">9B</span>
+    </span>
+    <span class="sobre-pista">Tocá para abrir</span>
+  </button>
+</div>
+
+<div id="invitacion">
+
+<header class="portada">
+  <canvas class="destellos" aria-hidden="true"></canvas>
+  <div class="portada-contenido">
+    <p class="colegio">Colegio Agustín Fernando de Pinedo</p>
+    <svg class="birrete" viewBox="0 0 64 44" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">
+      <path d="M32 4 3 16l29 12 29-12z" fill="currentColor" fill-opacity=".18"/>
+      <path d="M15 21.5v10c0 3.6 7.6 7.5 17 7.5s17-3.9 17-7.5v-10"/>
+      <path d="M32 16l19 4.5V32"/>
+      <path d="M49 32h4l-1 6h-2z" fill="currentColor"/>
+    </svg>
+    <h1 class="titulo" tabindex="-1">Nos Graduamos</h1>
+    <p class="curso">9no B <span>·</span> Promoción 2026</p>
+    <p class="fecha-portada" aria-label="Jueves 17 de diciembre">
+      <span class="lado" aria-hidden="true">Jueves</span>
+      <span class="dia" aria-hidden="true">17</span>
+      <span class="lado" aria-hidden="true">Diciembre</span>
+    </p>
+    <p class="anio-hora">2026 · 20:00 hs</p>
+  </div>
+  <a class="bajar" href="#cuenta-regresiva" aria-label="Ver la invitación">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+  </a>
+</header>
+
+<main>
+
+<section class="seccion" id="cuenta-regresiva">
+  <div class="contenedor revelar">
+    <p class="antetitulo">Cuenta regresiva</p>
+    <h2>Falta poco</h2>
+    <div class="adorno" aria-hidden="true"><i></i></div>
+    <div class="cuenta" id="cuenta" role="timer" aria-label="Tiempo que falta para la celebración">
+      <div><strong data-u="dias">--</strong><span>Días</span></div>
+      <div><strong data-u="horas">--</strong><span>Horas</span></div>
+      <div><strong data-u="minutos">--</strong><span>Minutos</span></div>
+      <div><strong data-u="segundos">--</strong><span>Segundos</span></div>
+    </div>
+    <p class="cuenta-mensaje" id="cuenta-mensaje" hidden></p>
+  </div>
+</section>
+
+<section class="seccion fondo-suave" id="promocion">
+  <div class="contenedor revelar">
+    <p class="antetitulo">9no B</p>
+    <h2>Promoción 2026</h2>
+    <div class="adorno" aria-hidden="true"><i></i></div>
+    <figure class="marco-foto">
+      <button type="button" data-visor="promocion">
+        <img src="img/promocion-2026.jpg" width="1600" height="1142" alt="Foto grupal de la Promoción 2026 del 9no B, con el uniforme azul y blanco, frente a un telón con flores blancas.">
+      </button>
+    </figure>
+    <blockquote class="lema">«Centenario del Natalicio de Luis Alberto del Paraná. Homenaje al Pedagogo Nacional Ramón Indalecio Cardozo en conmemoración del sesquicentenario de su nacimiento»</blockquote>
+  </div>
+</section>
+
+<section class="seccion oscura dedicatoria" id="dedicatoria">
+  <div class="contenedor angosto revelar">
+    <p class="antetitulo">Nuestras palabras</p>
+    <h2>Dedicatoria</h2>
+    <div class="adorno" aria-hidden="true"><i></i></div>
+    <span class="comillas" aria-hidden="true">“</span>
+    <p>Hoy cerramos una hermosa etapa llena de aprendizajes, desafíos y emociones.</p>
+    <p>Gracias de corazón a cada padre por el apoyo, el esfuerzo y el acompañamiento durante este camino. Y un agradecimiento especial al Colegio Agustín Fernando de Pinedo, a sus directivos y docentes, por ser parte fundamental de esta etapa.</p>
+    <p>Que este sea el comienzo de muchos sueños y éxitos por alcanzar.</p>
+    <p class="logramos">¡Lo logramos juntos!</p>
+  </div>
+</section>
+
+<section class="seccion" id="celebracion">
+  <div class="contenedor revelar">
+    <p class="antetitulo">Te esperamos</p>
+    <h2>La celebración</h2>
+    <div class="adorno" aria-hidden="true"><i></i></div>
+    <div class="detalles">
+      <article class="detalle">
+        <span class="icono" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4.5" width="18" height="16" rx="2.5"/><path d="M3 9.5h18M8 2.5v4M16 2.5v4"/><path d="M8 14h.01M12 14h.01M16 14h.01M8 17h.01M12 17h.01"/></svg></span>
+        <h3>Fecha</h3>
+        <p>Jueves 17 de diciembre</p>
+        <small>2026</small>
+      </article>
+      <article class="detalle">
+        <span class="icono" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.2 2"/></svg></span>
+        <h3>Hora</h3>
+        <p>20:00 hs</p>
+      </article>
+      <article class="detalle">
+        <span class="icono" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.1-7-11.5a7 7 0 0 1 14 0C19 14.9 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span>
+        <h3>Lugar</h3>
+        <p>Complejo José Meza</p>
+        <small>Bernardino Caballero, Ñemby</small>
+      </article>
+      <article class="detalle">
+        <span class="icono" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M10 6.5a2 2 0 1 1 2 2v1.6"/><path d="M12 10.1 3.4 16.5a.9.9 0 0 0 .5 1.6h16.2a.9.9 0 0 0 .5-1.6z"/></svg></span>
+        <h3>Vestimenta</h3>
+        <p><span class="muestra-blanco" aria-hidden="true"></span>Blanco</p>
+      </article>
+    </div>
+    <div class="botones">
+      <a class="boton boton-oro" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&amp;destination=Complejo%20Deportivo%20Jos%C3%A9%20Meza%2C%20%C3%91emby&amp;destination_place_id=ChIJL3Bs82OsXZQRTIUANM2pVAo">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11 21 3l-8 18-2-8z"/></svg>
+        Cómo llegar
+      </a>
+      <a class="boton boton-borde" id="agendar" target="_blank" rel="noopener" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Graduaci%C3%B3n%209no%20B%20%C2%B7%20Promoci%C3%B3n%202026&amp;dates=20261217T230000Z/20261218T030000Z&amp;location=Complejo%20Deportivo%20Jos%C3%A9%20Meza%2C%20Bernardino%20Caballero%2C%20%C3%91emby&amp;details=C%C3%B3digo%20de%20vestimenta%3A%20blanco.">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4.5" width="18" height="16" rx="2.5"/><path d="M3 9.5h18M8 2.5v4M16 2.5v4M12 12.5v5M9.5 15h5"/></svg>
+        Agendar la fecha
+      </a>
+    </div>
+    <div class="mapa">
+      <iframe title="Mapa: Complejo José Meza, Ñemby" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=-25.3968862,-57.5375966&amp;z=16&amp;hl=es&amp;output=embed"></iframe>
+    </div>
+  </div>
+</section>
+
+<section class="seccion fondo-suave" id="graduados">
+  <div class="contenedor revelar">
+    <p class="antetitulo">9no B</p>
+    <h2>Nuestros graduados</h2>
+    <div class="adorno" aria-hidden="true"><i></i></div>
+    <p class="nota">Tocá una foto para verla más grande.</p>
+    <div class="galeria">
+      <button type="button" data-visor="graduados"><img src="img/alumnos/alumno-01.jpg" width="472" height="591" loading="lazy" decoding="async" alt="Retrato 1 de 29 del 9no B"></button>
+      <button type="button" data-visor="graduados"><img src="img/alumnos/alumno-02.jpg" width="472" height="591" loading="lazy" decoding="async" alt="Retrato 2 de 29 del 9no B"></button>
+      <button type="button" data-visor="graduados"><img src="img/alumnos/alumno-03.jpg" width="472" height="591" loading="lazy" decoding="async" alt="Retrato 3 de 29 del 9no B"></button>
+      <button type="button" data-visor="graduados"><img src="img/alumnos/alumno-04.jpg" width="472" height="591" loading="lazy" decoding="async" alt="Retrato 4 de 29 del 9no B"></button>
+      <button type="button" data-visor="graduados"><img src="img/alumnos/alumno-05.jpg" width="472" height="591" loading="lazy" decoding="async" alt="Retrato 5 de 29 del 9no B"></button>
+      <button type="button" data-visor="graduados"><img src="img/alumnos/alumno-06.jpg" width="472" height="591" loading="lazy" decoding="async" alt="Retrato 6 de 29 del 9no B"></button>
+      <button type="button" data-visor="graduados"><img src="img/alumnos/alumno-07.jpg" width="472" height="591" loading="lazy" decoding="async" alt="Retrato 7 de 29 del 9no B"></button>
+      <button type="button" data-visor="graduados"><img src="img/alumnos/alumno-08.jpg" width="472" height="591" loading="lazy" decoding="async" alt="Retrato 8 de 29 del 9no B"></button>
+      <button type="button" data-visor="graduados"><img src="img/alumnos/alumno-09.jpg" width="472" height="591" loading="lazy" decoding="async" alt="Retrato 9 de 29 del 9no B"></button>
+      <button type="button" data-visor="graduados"><img src="img/alumnos/alumno-10.jpg" width="472" height="591" loading="lazy" decoding="async" alt="Retrato 10 de 29 del 9no B"></button>
+      <button type="button" data-visor="graduados"><img src="img/alumnos/alumno-11.jpg" width="472" height="591" loading="lazy" decoding="async" alt="Retrato 11 de 29 del 9no B"></button>
+      <button type="button" data-visor="graduados"><img src="img/alumnos/alumno-12.jpg" width="472" height="591" loading="lazy" decoding="async" alt="Retrato 12 de 29 del 9no B"></button>
+      <button type="button" data-visor="graduados"><img src="img/alumnos/alumno-13.jpg" width="472" height="591" loading="lazy" decoding="async" alt="Retrato 13 de 29 del 9no B"></button>
+      <button type="button" data-visor="graduados"><img src="img/alumnos/alumno-14.jpg" width="472" height="591" loading="lazy" decoding="async" alt="Retrato 14 de 29 del 9no B"></button>
+      <button type="button" data-visor="graduados"><img src="img/alumnos/alumno-15.jpg" width="472" height="591" loading="lazy" decoding="async" alt="Retrato 15 de 29 del 9no B"></button>
+      <button type="button" data-visor="graduados"><img src="img/alumnos/alumno-16.jpg" width="472" height="591" loading="lazy" decoding="async" alt="Retrato 16 de 29 del 9no B"></button>
+      <button type="button" data-visor="graduados"><img src="img/alumnos/alumno-17.jpg" width="472" height="591" loading="lazy" decoding="async" alt="Retrato 17 de 29 del 9no B"></button>
+      <button type="button" data-visor="graduados"><img src="img/alumnos/alumno-18.jpg" width="472" height="591" loading="lazy" decoding="async" alt="Retrato 18 de 29 del 9no B"></button>
+      <button type="button" data-visor="graduados"><img src="img/alumnos/alumno-19.jpg" width="472" height="591" loading="lazy" decoding="async" alt="Retrato 19 de 29 del 9no B"></button>
+      <button type="button" data-visor="graduados"><img src="img/alumnos/alumno-20.jpg" width="472" height="591" loading="lazy" decoding="async" alt="Retrato 20 de 29 del 9no B"></button>
+      <button type="button" data-visor="graduados"><img src="img/alumnos/alumno-21.jpg" width="472" height="591" loading="lazy" decoding="async" alt="Retrato 21 de 29 del 9no B"></button>
+      <button type="button" data-visor="graduados"><img src="img/alumnos/alumno-22.jpg" width="472" height="591" loading="lazy" decoding="async" alt="Retrato 22 de 29 del 9no B"></button>
+      <button type="button" data-visor="graduados"><img src="img/alumnos/alumno-23.jpg" width="472" height="591" loading="lazy" decoding="async" alt="Retrato 23 de 29 del 9no B"></button>
+      <button type="button" data-visor="graduados"><img src="img/alumnos/alumno-24.jpg" width="472" height="591" loading="lazy" decoding="async" alt="Retrato 24 de 29 del 9no B"></button>
+      <button type="button" data-visor="graduados"><img src="img/alumnos/alumno-25.jpg" width="472" height="591" loading="lazy" decoding="async" alt="Retrato 25 de 29 del 9no B"></button>
+      <button type="button" data-visor="graduados"><img src="img/alumnos/alumno-26.jpg" width="472" height="591" loading="lazy" decoding="async" alt="Retrato 26 de 29 del 9no B"></button>
+      <button type="button" data-visor="graduados"><img src="img/alumnos/alumno-27.jpg" width="472" height="591" loading="lazy" decoding="async" alt="Retrato 27 de 29 del 9no B"></button>
+      <button type="button" data-visor="graduados"><img src="img/alumnos/alumno-28.jpg" width="472" height="591" loading="lazy" decoding="async" alt="Retrato 28 de 29 del 9no B"></button>
+      <button type="button" data-visor="graduados"><img src="img/alumnos/alumno-29.jpg" width="472" height="591" loading="lazy" decoding="async" alt="Retrato 29 de 29 del 9no B"></button>
+    </div>
+  </div>
+</section>
+
+<section class="seccion oscura" id="confirmar">
+  <div class="contenedor angosto revelar">
+    <p class="antetitulo">¿Nos acompañás?</p>
+    <h2>Confirmá tu asistencia</h2>
+    <div class="adorno" aria-hidden="true"><i></i></div>
+    <p class="nota">Completá tu nombre y cuántas personas vienen: se envía por WhatsApp.</p>
+    <form class="formulario" id="form-confirmar">
+      <div>
+        <label for="nombre">Nombre y apellido</label>
+        <input id="nombre" name="nombre" autocomplete="name" maxlength="80" required>
+      </div>
+      <div>
+        <label for="cantidad">Cantidad de personas</label>
+        <div class="contador">
+          <button type="button" data-paso="-1" aria-label="Una persona menos">−</button>
+          <input id="cantidad" name="cantidad" type="number" inputmode="numeric" min="1" max="20" step="1" value="1" required>
+          <button type="button" data-paso="1" aria-label="Una persona más">+</button>
+        </div>
+      </div>
+      <button class="boton boton-oro" type="submit">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 20.5l1.6-5.4A8.4 8.4 0 1 1 21 11.5z"/></svg>
+        Confirmar por WhatsApp
+      </button>
+      <p class="aviso-form" id="aviso-confirmar" role="status"></p>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer class="pie">
+  <span class="guion">Promoción 2026</span>
+  Colegio Agustín Fernando de Pinedo&nbsp;· 9no&nbsp;B
+</footer>
+
+</div>
+
+<dialog class="visor" id="visor" aria-label="Foto en grande">
+  <button type="button" class="visor-boton visor-cerrar" aria-label="Cerrar">×</button>
+  <button type="button" class="visor-boton visor-ant" aria-label="Foto anterior">‹</button>
+  <figure>
+    <img alt="">
+    <figcaption></figcaption>
+  </figure>
+  <button type="button" class="visor-boton visor-sig" aria-label="Foto siguiente">›</button>
+</dialog>
+
+</body>
+</html>
